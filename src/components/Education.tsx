@@ -33,7 +33,7 @@ function Course(course: IEducation) {
   return (
       <div key={course.course_name} className="mx-auto max-w-xl mt-4 flex gap-6 border border-black/5 rounded-lg pt-4 pb-7 px-5 md:p-10 bg-gray-100 dark:bg-white/10 dark:hover:bg-white/20">
         <div>
-          <img src={ course.photo } className="" width="150" height="150" />
+          <img src={ course.photo } alt={ course.school_name } className="" width="150" height="150" />
         </div>
         <div className="">
           <h5 className="text-lg font-medium">{ course.course_name }</h5>
