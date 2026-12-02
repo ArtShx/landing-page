@@ -3,7 +3,7 @@ import { S3 } from '../data/aws';
 
 
 export let my_skills = new Map<string, ISkill>();
-data.map((skill) => {
+data.forEach((skill) => {
   my_skills.set(skill.key, {
     name: skill.name,
     logo: S3.url() + skill.logo

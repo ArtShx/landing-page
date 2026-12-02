@@ -21,7 +21,7 @@ function socials_onclick(identifier: string) {
 function ProfilePhoto() {
   return (
     <div className="mt-20">
-      <img className="w-20 h-20 rounded-full mx-auto border-[5px] border-white" src={PROFILE_IMAGE} alt="My Image"></img>
+      <img className="w-20 h-20 rounded-full mx-auto border-[5px] border-white" src={PROFILE_IMAGE} alt="Arthur Miada"></img>
     </div>
   )
 }
@@ -38,16 +38,16 @@ function Description() {
 function Socials() {
   return (
     <div className="flex flex-wrap items-center justify-center gap-3 px-4 text-lg font-medium">
-      <a href="https://www.github.com/ArtShx" target="_blank" className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-105 active:scale-105 transition cursor-pointer borderBlack text-gray-950 max-w-full" onClick={(e) => {socials_onclick("GitHub")}}>
+      <a href="https://www.github.com/ArtShx" target="_blank" rel="noreferrer" className="group bg-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-110 hover:scale-105 active:scale-105 transition cursor-pointer borderBlack text-gray-950 max-w-full" onClick={(e) => {socials_onclick("GitHub")}}>
         GitHub
         <FaGithub className="h-4 sm:h-8"/>
       </a>
-      <a href="https://www.linkedin.com/in/arthurmiada/" target="_blank" className="group bg-gray-950 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-105 hover:scale-105 active:scale-105 transition border-2 border-white border-opacity-40" onClick={(e) => {socials_onclick("LinkedIn")}}>
+      <a href="https://www.linkedin.com/in/arthurmiada/" target="_blank" rel="noreferrer" className="group bg-gray-950 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-105 hover:scale-105 active:scale-105 transition border-2 border-white border-opacity-40" onClick={(e) => {socials_onclick("LinkedIn")}}>
         LinkedIn
-        <img src={LKDIN_LOGO} className="h-4 sm:h-8"/>
+        <img src={LKDIN_LOGO} alt="LinkedIn" className="h-4 sm:h-8"/>
       </a>
 
-      <a href={CV_PATH} target="_blank" className="group bg-gray-950 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-105 hover:scale-105 active:scale-105 transition border-2 border-white border-opacity-40" download onClick={(e) => {socials_onclick("Curriculum")}}>
+      <a href={CV_PATH} target="_blank" rel="noreferrer" className="group bg-gray-950 text-white px-7 py-3 flex items-center gap-2 rounded-full outline-none focus:scale-105 hover:scale-105 active:scale-105 transition border-2 border-white border-opacity-40" download onClick={(e) => {socials_onclick("Curriculum")}}>
         Curriculum
         <GrDocumentPdf className="h-4 sm:h-8"/>
       </a>

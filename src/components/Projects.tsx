@@ -31,7 +31,7 @@ function Tools({tools}: {tools: string[]}) {
       {
         tools.map((tool) => {
           const skill = my_skills.get(tool); 
-          if (skill === undefined) {return }
+          if (skill === undefined) {return null}
           const key = skill?.name ?? "notfound";
           return (
             <li key={key} className="flex flex-wrap gap-2 mb-3 sm:mt-auto">

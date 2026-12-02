@@ -34,7 +34,7 @@ export class Period implements IPeriod {
     }
 
     if (yearDiff > 0) {
-      if (monthDiff == 0) {
+      if (monthDiff === 0) {
         return `${yearDiff} year${yearDiff > 1 ? 's' : ''}`;
       } else {
         return `${yearDiff} year${yearDiff > 1 ? 's' : ''} and ${monthDiff} month${monthDiff > 1 ? 's' : ''}`;
